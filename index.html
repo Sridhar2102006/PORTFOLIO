@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Sridhar Subramanian — AI & Full Stack Developer and Computer Science and Engineering student at Kongu Engineering College." />
+  <meta name="author" content="Sridhar Subramanian" />
+  <title>Sridhar Subramanian | AI & Full Stack Developer</title>
+
+  <!-- Google Fonts: Inter, Space Grotesk, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Devicon for clean developer tech icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Sridhar Subramanian Home">
+        SRIDHAR<span class="accent-dot">.</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="mobile-menu-toggle"
+        id="mobile-menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="availability-badge">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="greeting">Hi, I'm Sridhar.</span>
+            <span class="headline">Building Intelligent Solutions Through Code.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            AI &amp; Full Stack Developer <span class="divider">|</span> Computer Science Student <span class="divider">|</span> Technology Enthusiast
+          </p>
+
+          <p class="hero-description">
+            3rd-year B.E. Computer Science and Engineering student at Kongu Engineering College focused on machine learning systems, full-stack web architectures, and practical software engineering.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <a href="assets/resume.pdf" download="Sridhar_Subramanian_Resume.pdf" class="btn btn-secondary" id="resume-download-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/Sridhar2102006" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub Profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <!-- UPDATE LINKEDIN URL: Replace the href below with your actual LinkedIn profile URL -->
+            <a href="#contact" data-profile="linkedin" class="social-pill" aria-label="LinkedIn Profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Abstract Developer Visual Card -->
+        <div class="hero-visual reveal">
+          <div class="code-window">
+            <div class="code-window-header">
+              <div class="window-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="window-title">sridhar.config.json</span>
+              <button type="button" class="copy-json-btn" id="copy-json-btn" aria-label="Copy profile JSON" aria-live="polite">
+                Copy JSON
+              </button>
+            </div>
+            <div class="code-editor">
+              <span class="code-line-numbers" id="code-line-numbers" aria-hidden="true"></span>
+              <pre class="code-content"><code id="profile-json">{
+  <span class="code-key">"developer"</span>: <span class="code-str">"Sridhar Subramanian"</span>,
+  <span class="code-key">"role"</span>: <span class="code-str">"AI &amp; Full Stack Developer"</span>,
+  <span class="code-key">"education"</span>: {
+    <span class="code-key">"degree"</span>: <span class="code-str">"B.E. Computer Science"</span>,
+    <span class="code-key">"institution"</span>: <span class="code-str">"Kongu Engineering College"</span>,
+    <span class="code-key">"graduation"</span>: <span class="code-num">2028</span>
+  },
+  <span class="code-key">"focusAreas"</span>: [
+    <span class="code-str">"Artificial Intelligence"</span>,
+    <span class="code-str">"Machine Learning"</span>,
+    <span class="code-str">"Full Stack Systems"</span>,
+  ],
+  <span class="code-key">"status"</span>: <span class="code-str">"Building &amp; Open to Internships"</span>
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / ABOUT ME</span>
+          <h2 class="section-title">Engineering Purposeful Software</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="lead-paragraph">
+              I am a Computer Science and Engineering student passionate about building intelligent applications and solving real-world problems through technology. My interests include Artificial Intelligence, Machine Learning, Full Stack Development.
+            </p>
+            <p>
+              I enjoy transforming ideas into practical applications, exploring emerging technologies, and continuously improving my technical skills through hands-on development. Whether training predictive models or architecting responsive web workflows, I prioritize clean logic, usability, and maintainable engineering.
+            </p>
+
+            
+          </div>
+
+          <aside class="education-card reveal" aria-label="Education Details">
+            <div class="edu-card-header">
+              <span class="edu-badge">EDUCATION</span>
+              <span class="edu-year">3rd Year Undergraduate</span>
+            </div>
+
+            <div class="edu-timeline">
+              <div class="edu-timeline-dot" aria-hidden="true"></div>
+              <div class="edu-details">
+                <h3 class="edu-degree">B.E. Computer Science and Engineering</h3>
+                <p class="edu-institution">Kongu Engineering College</p>
+                <p class="edu-location">Perundurai, Tamil Nadu, India</p>
+
+                <div class="edu-metrics">
+                  <div class="metric-box">
+                    <span class="metric-label">Expected Graduation</span>
+                    <span class="metric-value">2028</span>
+                  </div>
+                  <div class="metric-box">
+                    <span class="metric-label">Current CGPA</span>
+                    <span class="metric-value">7.5</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / TECHNICAL STACK</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-subtitle">
+            Core languages, frameworks, and tools used across full-stack, mobile, and machine learning development.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-category-icon" aria-hidden="true">{ }</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="devicon-java-plain" aria-hidden="true"></i><span>Java</span></li>
+              <li class="skill-tag"><i class="devicon-python-plain" aria-hidden="true"></i><span>Python</span></li>
+              <li class="skill-tag"><i class="devicon-c-plain" aria-hidden="true"></i><span>C</span></li>
+              <li class="skill-tag"><i class="devicon-javascript-plain" aria-hidden="true"></i><span>JavaScript</span></li>
+            </ul>
+          </article>
+
+          <!-- Frontend -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-category-icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Frontend</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="devicon-html5-plain" aria-hidden="true"></i><span>HTML5</span></li>
+              <li class="skill-tag"><i class="devicon-css3-plain" aria-hidden="true"></i><span>CSS3</span></li>
+              <li class="skill-tag"><i class="devicon-javascript-plain" aria-hidden="true"></i><span>JavaScript</span></li>
+              <li class="skill-tag"><i class="devicon-react-original" aria-hidden="true"></i><span>React.js</span></li>
+              <li class="skill-tag"><i class="devicon-tailwindcss-original" aria-hidden="true"></i><span>Tailwind CSS</span></li>
+            </ul>
+          </article>
+
+          <!-- Backend -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-category-icon" aria-hidden="true">API</span>
+              <h3>Backend</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="devicon-nodejs-plain" aria-hidden="true"></i><span>Node.js</span></li>
+              <li class="skill-tag"><i class="devicon-express-original" aria-hidden="true"></i><span>Express.js</span></li>
+              <li class="skill-tag"><i class="devicon-php-plain" aria-hidden="true"></i><span>PHP</span></li>
+            </ul>
+          </article>
+
+          <!-- Databases -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-category-icon" aria-hidden="true">DB</span>
+              <h3>Databases</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="devicon-mysql-plain" aria-hidden="true"></i><span>MySQL</span></li>
+              <li class="skill-tag"><i class="devicon-mongodb-plain" aria-hidden="true"></i><span>MongoDB</span></li>
+              <li class="skill-tag"><i class="devicon-postgresql-plain" aria-hidden="true"></i><span>PostgreSQL</span></li>
+            </ul>
+          </article>
+
+          <!-- AI & Machine Learning -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-category-icon" aria-hidden="true">AI</span>
+              <h3>AI &amp; Machine Learning</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="devicon-python-plain" aria-hidden="true"></i><span>Machine Learning</span></li>
+              <li class="skill-tag"><i class="devicon-tensorflow-original" aria-hidden="true"></i><span>TensorFlow</span></li>
+              <li class="skill-tag"><i class="devicon-scikitlearn-plain" aria-hidden="true"></i><span>Scikit-learn</span></li>
+              <li class="skill-tag"><span class="tag-dot" aria-hidden="true"></span><span>Predictive Analytics</span></li>
+            </ul>
+          </article>
+
+          
+
+          <!-- Mobile Development -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-category-icon" aria-hidden="true">APP</span>
+              <h3>Mobile Development</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="devicon-react-original" aria-hidden="true"></i><span>React Native</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / SELECTED WORK</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Academic, hackathon, and exploratory engineering projects across machine learning, blockchain, web systems, and mobile concepts.
+          </p>
+        </div>
+
+        <div class="project-filters" role="group" aria-label="Filter projects by category">
+          <button type="button" class="project-filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="project-filter" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+          <button type="button" class="project-filter" data-filter="full-stack" aria-pressed="false">Full Stack</button>
+          <button type="button" class="project-filter" data-filter="blockchain" aria-pressed="false">Blockchain</button>
+          <button type="button" class="project-filter" data-filter="mobile" aria-pressed="false">Mobile</button>
+        </div>
+        <p class="sr-only" id="project-filter-status" role="status" aria-live="polite" aria-atomic="true"></p>
+
+        <div class="projects-grid">
+          <!-- Project 1: OptiDeliver -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-visual visual-ml" aria-hidden="true">
+              <svg class="project-illustration" viewBox="0 0 240 110" fill="none" aria-hidden="true">
+                <path d="M25 86h190M39 86V62h24v24m17 0V43h24v43m17 0V53h24v33m17 0V25h24v61" stroke="currentColor" stroke-width="1.5"/>
+                <path d="m43 52 35-18 29 10 34-22 34 8 24-17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="78" cy="34" r="3" fill="currentColor"/><circle cx="107" cy="44" r="3" fill="currentColor"/><circle cx="141" cy="22" r="3" fill="currentColor"/><circle cx="175" cy="30" r="3" fill="currentColor"/>
+              </svg>
+              <span class="visual-label">ML // PREDICTIVE ANALYTICS</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <h3 class="project-title">OptiDeliver</h3>
+                <span class="status-pill status-wip">In Development</span>
+              </div>
+
+              <p class="project-description">
+                A machine learning-based delivery slot prediction system designed to improve delivery planning and predict suitable delivery windows.
+              </p>
+
+              <ul class="tech-stack-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>Machine Learning</li>
+                <li>Random Forest</li>
+                <li>CatBoost</li>
+              </ul>
+
+              
+            </div>
+          </article>
+
+          <!-- Project 2: HONEY-CHAIN -->
+          <article class="project-card reveal" data-category="blockchain">
+            <div class="project-visual visual-chain" aria-hidden="true">
+              <svg class="project-illustration" viewBox="0 0 240 110" fill="none" aria-hidden="true">
+                <path d="m61 55 31-25 43 2 34 25-18 34-43 5-38-17-9-24Z" stroke="currentColor" stroke-width="1.5"/>
+                <path d="m92 30 16 24m27-22-9 24m43 1-27-1m9 33-9-32m-34 37 2-37m-40 12 38 25" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="61" cy="55" r="5" fill="#18181B" stroke="currentColor" stroke-width="2"/><circle cx="92" cy="30" r="5" fill="#18181B" stroke="currentColor" stroke-width="2"/><circle cx="135" cy="32" r="5" fill="#18181B" stroke="currentColor" stroke-width="2"/><circle cx="169" cy="57" r="5" fill="#18181B" stroke="currentColor" stroke-width="2"/><circle cx="151" cy="91" r="5" fill="#18181B" stroke="currentColor" stroke-width="2"/><circle cx="108" cy="96" r="5" fill="#18181B" stroke="currentColor" stroke-width="2"/><circle cx="70" cy="79" r="5" fill="#18181B" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              <span class="visual-label">WEB3 // BLOCKCHAIN</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <h3 class="project-title">HONEY-CHAIN</h3>
+                <span class="status-pill status-active">Repository</span>
+              </div>
+
+              <p class="project-description">
+                A technology project focused on exploring blockchain-based solutions, decentralized architecture patterns, and tamper-evident workflows.
+              </p>
+
+              <ul class="tech-stack-list" aria-label="Technologies used">
+                <li>Blockchain</li>
+                <li>Distributed Systems</li>
+                <li>Cryptography</li>
+              </ul>
+
+              
+            </div>
+          </article>
+
+          <!-- Project 3: Student Leave Management System -->
+          <article class="project-card reveal" data-category="full-stack">
+            <div class="project-visual visual-web" aria-hidden="true">
+              <svg class="project-illustration" viewBox="0 0 240 110" fill="none" aria-hidden="true">
+                <rect x="39" y="20" width="118" height="70" rx="7" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M39 36h118M52 29h2m8 0h2m8 0h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M57 51h42m-42 12h70m-70 12h52" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="m161 53 15-10 15 10v22l-15 10-15-10V53Z" stroke="currentColor" stroke-width="1.5"/>
+                <path d="m168 65 6 6 11-13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="visual-label">FULL STACK // WORKFLOW</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <h3 class="project-title">Student Leave Management System</h3>
+                <span class="status-pill status-active">Academic Build</span>
+              </div>
+
+              <p class="project-description">
+                A web-based system for managing student leave applications and administrative approval workflows with structured database tracking.
+              </p>
+
+              <ul class="tech-stack-list" aria-label="Technologies used">
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+
+              
+            </div>
+          </article>
+
+          <!-- Project 4: AI Voice Assistant (JARVIS) -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-visual visual-ai" aria-hidden="true">
+              <svg class="project-illustration" viewBox="0 0 240 110" fill="none" aria-hidden="true">
+                <rect x="103" y="19" width="34" height="52" rx="17" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M94 54v4a26 26 0 0 0 52 0v-4m-26 30v10m-15 0h30" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M46 54h10l7-15 11 31 10-23 8 14m78-7h9l7-16 11 32 10-23 8 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="visual-label">VOICE AI // AUTOMATION</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <h3 class="project-title">AI Voice Assistant (NEERON AI)</h3>
+                <span class="status-pill status-concept">Concept</span>
+              </div>
+
+              <p class="project-description">
+                A voice-controlled assistant concept designed to support website navigation and automate user interactions using browser speech APIs.
+              </p>
+
+              <ul class="tech-stack-list" aria-label="Technologies used">
+                <li>JavaScript</li>
+                <li>Speech Recognition API</li>
+                <li>Speech Synthesis API</li>
+                <li>AI API Integration</li>
+              </ul>
+
+              
+            </div>
+          </article>
+
+          <!-- Project 5: Salon Booking Application -->
+          <article class="project-card reveal" data-category="mobile">
+            <div class="project-visual visual-mobile" aria-hidden="true">
+              <svg class="project-illustration" viewBox="0 0 240 110" fill="none" aria-hidden="true">
+                <rect x="87" y="10" width="66" height="91" rx="11" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M110 19h20m-43 11h66m-46 60h26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <rect x="99" y="40" width="14" height="14" rx="3" stroke="currentColor" stroke-width="1.5"/><rect x="127" y="40" width="14" height="14" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="99" y="63" width="14" height="14" rx="3" stroke="currentColor" stroke-width="1.5"/><rect x="127" y="63" width="14" height="14" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                <path d="m102 47 3 3 6-7m22 4h6m-36 23h6m22 0h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="visual-label">MOBILE // CROSS-PLATFORM</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <h3 class="project-title">Salon Booking Application</h3>
+                <span class="status-pill status-concept">Concept</span>
+              </div>
+
+              <p class="project-description">
+                A mobile application concept for salon appointment booking, time-slot scheduling, and service catalog management.
+              </p>
+
+              <ul class="tech-stack-list" aria-label="Technologies used">
+                <li>React Native</li>
+                <li>Node.js</li>
+                <li>MongoDB</li>
+                <li>Firebase</li>
+              </ul>
+
+              
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Leadership Section -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / RECOGNITION &amp; ROLES</span>
+          <h2 class="section-title">Achievements &amp; Leadership</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card reveal">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
+            <div class="achievement-content">
+              <span class="achievement-meta">COMPETITION</span>
+              <h3>Winner — KEC Ideathon 2026 and 2025</h3>
+              <p>Recognized for innovative problem-solving and solution design at Kongu Engineering College's campus ideathon.</p>
+            </div>
+          </article>
+
+          
+
+          <article class="achievement-card reveal">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <div class="achievement-content">
+              <span class="achievement-meta">INNOVATION</span>
+              <h3>Convener - Institution's Innovation Council (IIC)</h3>
+              <p>Active involvement in IIC initiatives supporting campus entrepreneurship, ideation workshops, and prototype development.</p>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <div class="achievement-content">
+              <span class="achievement-meta">ENGINEERING PRACTICE</span>
+              <h3>Technical Project Development &amp; Hackathons</h3>
+              <p>Consistent participation in hackathons and hands-on software builds spanning AI models, web platforms, and mobile prototypes.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-wrapper reveal">
+          <div class="contact-header">
+            <span class="section-tag">05 / GET IN TOUCH</span>
+            <h2 class="section-title">Let's Build Something Together.</h2>
+            <p class="contact-description">
+              I'm always interested in connecting with developers, collaborating on innovative projects, and exploring new opportunities.
+            </p>
+          </div>
+
+          <div class="contact-cards">
+            <!-- UPDATE EMAIL ADDRESS: Replace sridhar.dev@example.com with your actual email address -->
+            <div class="contact-email-group">
+              <a href="mailto:sridhar.dev@example.com" class="contact-card" data-contact="email">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+                <div class="contact-info">
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">Send an Email</span>
+                </div>
+              </a>
+              <button type="button" class="copy-email-btn" id="copy-email-btn">
+                Copy Email
+              </button>
+            </div>
+
+            <a href="https://github.com/Sridhar2102006" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">@Sridhar2102006</span>
+              </div>
+            </a>
+
+            <!-- UPDATE LINKEDIN URL: Replace href with your actual LinkedIn profile URL -->
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-card" data-profile="linkedin">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">Sridhar Subramanian</span>
+              </div>
+            </a>
+
+            <div class="contact-card contact-card-static">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">SRIDHAR<span class="accent-dot">.</span></a>
+        <p class="footer-tagline">AI &amp; Full Stack Developer building practical, intelligent software.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="https://github.com/Sridhar2102006" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </a>
+        <!-- UPDATE LINKEDIN URL: Replace href with your actual LinkedIn profile URL -->
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-profile="linkedin">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="copyright-year"></span> Sridhar Subramanian. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+  <p class="copy-status-toast" id="contact-copy-status" role="status" aria-live="polite" aria-atomic="true"></p>
+
+  <script src="index.js"></script>
+</body>
+</html>
